@@ -1,5 +1,6 @@
 # Making Sense of LLM Decisions
 This is a cloned repo of the code which is based on the paper "Making Sense of LLM Decisions: A Prototype-based Framework for Explainable Classification"
+
 Paper link here: https://ojs.aaai.org/index.php/AAAI/article/view/39892/43853
 
 # Step by Step Guide:
@@ -80,6 +81,12 @@ This code works with these models:
 * Llama-3.2-3B
 * Qwen2.5-7B-Instruct-1M
 * Mistral-7B-Instruct-v0.2
+
+And these datasets:
+* IMDB – Movie reviews
+* Hotel – Hotel feedback
+* DBPedia – Knowledge base entries
+* Consumer – Consumer complaints
 
 # Contact
 For any questions contact the author at: ty_mitchell@uri.edu
