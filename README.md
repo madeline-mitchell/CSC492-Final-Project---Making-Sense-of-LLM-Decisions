@@ -79,6 +79,9 @@ The following software packages are required:
 * sentence_transformers
 * FlagEmbedding
 
+# System Requirements
+I ran this code on a NVIDIA A100-SXM4-80GB with 40gb of ram and 8 CPU cores.
+
 # Models
 This code works with these models:
 * Llama-3.1-8B-Instruct
