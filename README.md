@@ -74,6 +74,10 @@ The following software packages are required:
 * yarl==1.9.2
 * ypy-websocket==0.8.4
 * zipp==3.16.2
+* seaborn
+* evaluation
+* sentence_transformers
+* FlagEmbedding
 
 # Models
 This code works with these models:
