@@ -78,6 +78,7 @@ The following software packages are required:
 * evaluation
 * sentence_transformers
 * FlagEmbedding
+* tensorboard
 
 # System Requirements
 I ran this code on a NVIDIA A100-SXM4-80GB with 40gb of ram and 8 CPU cores.
